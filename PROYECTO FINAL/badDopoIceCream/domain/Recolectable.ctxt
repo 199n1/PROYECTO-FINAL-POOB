@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Recolectable
+comment0.text=\r\n\ Interface\ para\ objetos\ que\ pueden\ ser\ recolectados\r\n
+comment1.params=
+comment1.target=void\ recolectar()
+comment1.text=\r\n\ Recolecta\ el\ objeto\r\n
+comment2.params=
+comment2.target=boolean\ isActiva()
+comment2.text=\r\n\ Verifica\ si\ el\ objeto\ esta\ activo\ (puede\ ser\ recolectado)\r\n
+comment3.params=
+comment3.target=int\ getPuntos()
+comment3.text=\r\n\ Obtiene\ los\ puntos\ que\ otorga\ al\ ser\ recolectado\r\n
+numComments=4

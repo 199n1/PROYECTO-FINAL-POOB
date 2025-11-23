@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Destructible
+comment0.text=\r\n\ Interface\ para\ objetos\ que\ pueden\ ser\ destruidos\r\n
+comment1.params=
+comment1.target=void\ destruir()
+comment1.text=\r\n\ Destruye\ el\ objeto\r\n
+comment2.params=
+comment2.target=boolean\ isActivo()
+comment2.text=\r\n\ Verifica\ si\ el\ objeto\ esta\ activo\r\n
+comment3.params=
+comment3.target=void\ activar()
+comment3.text=\r\n\ Reactiva\ el\ objeto\r\n
+numComments=4

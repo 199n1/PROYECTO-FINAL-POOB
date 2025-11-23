@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Banano
+comment0.text=\r\n\ Clase\ que\ representa\ un\ banano\ en\ el\ juego\r\n\ Los\ bananos\ son\ frutas\ estaticas\ que\ no\ se\ mueven\r\n
+comment1.params=x\ y
+comment1.target=Banano(int,\ int)
+comment1.text=\r\n\ Constructor\ de\ Banano\r\n
+comment2.params=
+comment2.target=java.lang.String\ getTipo()
+comment2.text=\r\n\ Obtiene\ el\ tipo\ de\ fruta\r\n
+comment3.params=
+comment3.target=void\ actualizar()
+comment3.text=\r\n\ Actualiza\ el\ comportamiento\ del\ banano\r\n\ Los\ bananos\ son\ estaticos,\ por\ lo\ que\ este\ metodo\ no\ hace\ nada\r\n
+numComments=4

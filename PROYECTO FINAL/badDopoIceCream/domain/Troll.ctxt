@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Troll
+comment0.text=\r\n\ Clase\ que\ representa\ un\ Troll\r\n\ El\ Troll\ se\ mueve\ en\ patron\ fijo\ y\ no\ rompe\ bloques\r\n
+comment1.params=x\ y\ mapa
+comment1.target=Troll(int,\ int,\ Mapa)
+comment1.text=\r\n\ Constructor\ de\ Troll\r\n
+comment2.params=
+comment2.target=java.lang.String\ getTipo()
+comment2.text=\r\n\ Obtiene\ el\ tipo\ de\ enemigo\r\n
+comment3.params=
+comment3.target=void\ actualizar()
+comment3.text=\r\n\ Actualiza\ el\ comportamiento\ del\ Troll\r\n\ Se\ mueve\ siguiendo\ un\ patron\ fijo\r\n
+numComments=4
